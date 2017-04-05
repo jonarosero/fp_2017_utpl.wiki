@@ -7,3 +7,8 @@ netbeans
 
 ***
 hacer una wiki con la información. 
+
+
+***
+
+Paradigmas de programación. 
