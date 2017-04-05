@@ -11,4 +11,4 @@ hacer una wiki con la información.
 
 ***
 
-Paradigmas de programación. 
+Paradigmas de programación.  Y PRESESNTACION IMPRESJS
