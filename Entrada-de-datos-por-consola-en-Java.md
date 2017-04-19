@@ -21,7 +21,7 @@ Un ejemplo de como hacer una entrada de datos usando la clase _Scanner_:
      
      {
             
-             Scanner scanner = nes Scanner (System.in);
+             Scanner scanner = new Scanner (System.in);
 
              System.out.print ("Ingrese nombre edad altura: ");
 
