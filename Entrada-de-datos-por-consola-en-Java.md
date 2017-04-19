@@ -1,6 +1,6 @@
 # La clase _Scanner_
 > Desde la versión 5.0 de Java, se ha incluido la case _Scanner_ la cual nos permite leer datos obtenidos de un teclado, fichero o un texto y guardándolos como una cadena de caracteres. Esta clase se incluyo para facilitar la entrada de datos, ya que se conecta directamente con _System.in._
-* Para poder hacer uso de la clase Scanner se debe incluir el siguiente código en en e programa:
+* Para poder hacer uso de la clase Scanner se debe incluir el siguiente código en el programa:
 
 _import java.util.Scanner;_
 * Para leer la entrada a la consola se debe construir un objeto de _Scanner_  pasando el objeto _System.in_ al constructor _Scanner_.
