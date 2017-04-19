@@ -27,7 +27,7 @@ Un ejemplo de como hacer una entrada de datos usando la clase _Scanner_:
 
              String nom = scanner.next();
 
-             int edad = scanner.nestInt();
+             int edad = scanner.nesxInt();
 
              double altura = scanner.nextDouble();
 
