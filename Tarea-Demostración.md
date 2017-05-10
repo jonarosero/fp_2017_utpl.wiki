@@ -26,3 +26,8 @@ netbeans
 ## Trabajo en clase
 * Hacer una imagen de la prueba de escritorio
 * Hacer los ejercicios del libro Metodología de la programación orientada a objetos segunda edición. Pág. 51, Ejercicios: 1, 2, 6, 7, 8, 9, 12 y 17. Pág. 83, Ejercicios: 1, 3, 4, 5, 8, 9 y 19.
+## For
+* for ( int cont = 1; vont <= 10; cont++){
+
+}
+
