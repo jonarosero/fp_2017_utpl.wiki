@@ -72,3 +72,12 @@ El juego presenta un único nivel en el cual tendrás que sobrevivir intentando 
 El desarrollar un juego me permite aprender más acerca de los temas vistos en clases de fundamentos de la programación, utilizándolos de forma práctica para el funcionamiento de todo el juego. Además, con el uso de la biblioteca de pilas engine, me ha obligado a consultar y aprender nuevas cosas sobre los paradigmas de la programación y adentrarme más al lenguaje de Python.
 # Anexos
  
+![Menú del juego](https://github.com/jonarosero/fp_2017_utpl/blob/master/Imagenes_Juego/20370623_1452666864779952_392584046_n.png)
+
+![El juego ](https://github.com/jonarosero/fp_2017_utpl/blob/master/Imagenes_Juego/20370882_1452668638113108_1261721370_n.png)
+
+![Fin del juego](https://github.com/jonarosero/fp_2017_utpl/blob/master/Imagenes_Juego/20403436_1452668788113093_650416517_n.png)
+
+![Menú de opciones](https://github.com/jonarosero/fp_2017_utpl/blob/master/Imagenes_Juego/20292396_1452669018113070_1022542091_n.png)
+
+![Instrucciones del juego](https://github.com/jonarosero/fp_2017_utpl/blob/master/Imagenes_Juego/20370959_1452668891446416_1781552149_n.png)
